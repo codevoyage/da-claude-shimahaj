@@ -1,0 +1,11 @@
+{
+  "variantName": "hero-fullbleed",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Full-bleed forest photograph (~1280x450 desktop, 375x350 mobile) with centered white H1 overlaid.",
+  "contentPattern": "Photo background with H1 title overlay",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Top-of-page banner: row 1 holds the background image, row 2 holds the H1 title (optional subheading/CTA).",
+  "reuseGuidance": "Use for any edge-to-edge photographic page header with centered overlaid title. Use plain hero when the banner is not full width."
+}

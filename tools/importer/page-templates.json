@@ -1,0 +1,81 @@
+{
+  "templates": [
+    {
+      "name": "home",
+      "urls": [
+        "https://corporate.centerparcs.co.uk/"
+      ],
+      "representativeUrl": "https://corporate.centerparcs.co.uk/",
+      "description": "Corporate homepage: full-bleed hero, centered intro text, two rows of three teaser cards",
+      "blocks": [
+        {
+          "name": "hero-fullbleed",
+          "instances": [
+            ".hero.cmp-teaser--hero .cmp-teaser"
+          ]
+        },
+        {
+          "name": "cards-teaser",
+          "instances": [
+            ".cmp-container--gutter-large.aem-GridColumn--offset--default--0:not(:has(.cmp-teaser--background-wood))",
+            ".cmp-container--gutter-large.aem-GridColumn--offset--default--0:has(.cmp-teaser--background-wood)"
+          ]
+        }
+      ],
+      "urlPattern": "/",
+      "sections": [
+        {
+          "id": "rc2",
+          "name": "Hero",
+          "selector": [
+            ".hero.cmp-teaser--hero"
+          ],
+          "style": null,
+          "blocks": [
+            "hero-fullbleed"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc3",
+          "name": "Intro",
+          "selector": [
+            ".text.uxp-component.aem-GridColumn--default--8.aem-GridColumn--offset--default--2"
+          ],
+          "style": "centered",
+          "blocks": [],
+          "defaultContent": [
+            ".text.uxp-component.aem-GridColumn--default--8.aem-GridColumn--offset--default--2 > .cmp-text"
+          ]
+        },
+        {
+          "id": "rc4",
+          "name": "Pillars teasers",
+          "selector": [
+            ".cmp-container--gutter-large.aem-GridColumn--offset--default--0:not(:has(.cmp-teaser--background-wood))"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-teaser"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "rc5",
+          "name": "Company teasers",
+          "selector": [
+            ".cmp-container--gutter-large.aem-GridColumn--offset--default--0:has(.cmp-teaser--background-wood)"
+          ],
+          "style": null,
+          "blocks": [
+            "cards-teaser"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "projectType": "da"
+  }
+}

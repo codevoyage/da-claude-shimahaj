@@ -1,0 +1,11 @@
+{
+  "type": "da",
+  "sites": {
+    "da-claude-shimahaj": {
+      "previewOrg": "codevoyage",
+      "previewSite": "da-claude-shimahaj",
+      "contentHostUrl": "https://content.da.live/codevoyage/da-claude-shimahaj/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  }
+}

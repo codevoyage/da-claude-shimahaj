@@ -1,0 +1,11 @@
+{
+  "variantName": "cards-teaser",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "3 teasers per row on desktop, stacked on mobile. Each: image on top, H2 title, paragraph, solid rectangular CTA button.",
+  "contentPattern": "Teaser items: image, heading, description, CTA link to detail page",
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "One row per teaser: first cell image, second cell H2 title, description paragraph and a bold CTA link (renders as button).",
+  "reuseGuidance": "Use for grids of borderless image-led teasers that each link to a detail page (e.g. ESG pillars, company sections)."
+}

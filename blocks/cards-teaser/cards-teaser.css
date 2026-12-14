@@ -1,0 +1,130 @@
+/* cards-teaser: Center Parcs text-image teaser grid (values from source computed styles) */
+
+/* Source teaser rows are full-bleed (no max-width) with 14px / 60px side gutters */
+main > .section > .cards-teaser-wrapper {
+  max-width: none;
+}
+
+.cards-teaser ul:has(.cards-teaser-card-body) {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr;
+  align-items: start;
+}
+
+/* Source column: 0 14px padding, 15px column margin + 16px teaser margin below */
+.cards-teaser li:has(> .cards-teaser-card-body) {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 15px;
+  padding: 0 14px 16px;
+}
+
+/* Image: inline-image line gap of 7px below the picture in the source */
+.cards-teaser .cards-teaser-card-image {
+  padding-bottom: 7px;
+  line-height: 0;
+}
+
+.cards-teaser .cards-teaser-card-image picture {
+  display: block;
+}
+
+/* Source renders Scene7 renditions with height capped at 500px, centred horizontally */
+.cards-teaser .cards-teaser-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 840 / 500;
+  object-fit: cover;
+  object-position: 50% 0%;
+}
+
+/* Content area: white panel inset from the image edges */
+.cards-teaser .cards-teaser-card-body {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  margin: 0 25px 25px;
+  padding: 15px;
+  background-color: var(--background-color);
+}
+
+.cards-teaser .cards-teaser-card-body h2 {
+  margin: 0 0 0.625em;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cards-teaser .cards-teaser-card-body p {
+  margin: 0 0 0.625em;
+  color: var(--text-color);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+main .cards-teaser .cards-teaser-card-body .cards-teaser-card-cta {
+  margin: 0;
+}
+
+/* CTA keyboard focus: source shows a 1px blue border, no background change */
+main .cards-teaser a.button.primary:focus {
+  border: 1px solid rgb(91 157 217);
+  background-color: var(--button-bg-color);
+}
+
+main .cards-teaser a.button.primary:hover {
+  background-color: var(--button-hover-bg);
+}
+
+@media (width >= 600px) {
+  .cards-teaser .cards-teaser-card-image img {
+    aspect-ratio: 1024 / 500;
+  }
+}
+
+@media (width >= 768px) {
+  .cards-teaser .cards-teaser-card-body {
+    margin: 0 30px 30px;
+    padding: 20px;
+  }
+
+  .cards-teaser .cards-teaser-card-body h2 {
+    font-size: 24px;
+  }
+
+  .cards-teaser .cards-teaser-card-body p {
+    font-size: 16px;
+  }
+}
+
+@media (width > 768px) {
+  .cards-teaser ul:has(.cards-teaser-card-body) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (width >= 1024px) {
+  .cards-teaser .cards-teaser-card-body {
+    margin: 0 40px 40px;
+    padding: 25px;
+  }
+}
+
+@media (width > 1024px) {
+  .cards-teaser .cards-teaser-card-image img {
+    aspect-ratio: 1400 / 500;
+  }
+}
+
+@media (width >= 1200px) {
+  main > .section > .cards-teaser-wrapper {
+    padding: 0 60px;
+  }
+}

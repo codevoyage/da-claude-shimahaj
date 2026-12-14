@@ -1,0 +1,81 @@
+/* hero-fullbleed — values from source .cmp-teaser--hero (corporate.centerparcs.co.uk) */
+
+/* full-bleed: escape the section content max-width / gutter */
+main > .section > .hero-fullbleed-wrapper {
+  max-width: 100%;
+  padding: 0;
+}
+
+.hero-fullbleed {
+  position: relative;
+  color: #fff;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* image area defines the block height (source .cmp-image: 21.875em / 28.125em) */
+.hero-fullbleed .hero-fullbleed-media {
+  height: 350px;
+}
+
+.hero-fullbleed .hero-fullbleed-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.hero-fullbleed .hero-fullbleed-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+}
+
+/* overlaid text: absolute, 5% side insets, vertically centered */
+.hero-fullbleed .hero-fullbleed-content {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  right: 5%;
+  transform: translateY(-50%);
+}
+
+.hero-fullbleed .hero-fullbleed-content h1,
+.hero-fullbleed .hero-fullbleed-content h2,
+.hero-fullbleed .hero-fullbleed-content p {
+  color: #fff;
+  text-align: center;
+  text-shadow: rgb(0 0 0 / 30%) 1px 2px 4px;
+}
+
+.hero-fullbleed .hero-fullbleed-content h1 {
+  font-family: var(--heading-font-family);
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 0.3125em;
+}
+
+/* no image authored: fall back to in-flow dark text */
+.hero-fullbleed.no-image .hero-fullbleed-content {
+  position: static;
+  transform: none;
+  padding: 40px 5%;
+}
+
+.hero-fullbleed.no-image .hero-fullbleed-content * {
+  color: var(--text-color);
+  text-shadow: none;
+}
+
+/* source switches hero height and title size at 768px */
+@media (width >= 768px) {
+  .hero-fullbleed .hero-fullbleed-media {
+    height: 450px;
+  }
+
+  .hero-fullbleed .hero-fullbleed-content h1 {
+    font-size: 44px;
+  }
+}

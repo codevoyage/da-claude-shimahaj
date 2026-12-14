@@ -9,3 +9,5 @@ helix-importer-ui
 *.bak
 .idea
 .playwright-mcp/
+migration-work/footer-validation/
+migration-work/navigation-validation/

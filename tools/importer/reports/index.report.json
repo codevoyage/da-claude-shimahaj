@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://corporate.centerparcs.co.uk/",
+  "path": "index",
+  "timestamp": "2026-12-14T18:26:56.051Z",
+  "title": "Center Parcs Corporate",
+  "template": "home",
+  "blocks": [
+    "hero-fullbleed",
+    "cards-teaser",
+    "cards-teaser"
+  ],
+  "importScript": "e7c715a63120"
+}
